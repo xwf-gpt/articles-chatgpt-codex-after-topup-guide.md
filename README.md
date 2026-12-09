@@ -1,5 +1,7 @@
 # ChatGPT 充值后 Codex 怎么用？国内 Plus / Pro 用户开发指南
 
+> 新下单请使用新的第三方推广入口；已付款的旧订单、退款和售后仍按原订单通知处理，不要把旧订单号填到新站。
+
 很多国内用户完成 ChatGPT Plus 或 Pro 充值后，下一步最关心的就是：
 
 * Codex 在哪里打开？
@@ -10,7 +12,7 @@
 
 如果你还没有完成 ChatGPT Plus、Pro 或 Codex 相关服务开通，可以先查看：
 
-**爱续费：https://cwx.aixufei.com**
+**爱续费：https://cwxaichong.com/**
 
 ---
 
@@ -208,7 +210,7 @@ Codex 更偏向程序开发场景。
 
 当前可选方案：
 
-**爱续费：https://cwx.aixufei.com**
+**爱续费：https://cwxaichong.com/**
 
 不要因为“Pro 更高级”就直接升级，先看自己的真实任务量。
 
@@ -327,6 +329,6 @@ ChatGPT / Codex
 
 国内 ChatGPT Plus、Pro、Codex 自助开通及订单查询：
 
-**爱续费：https://cwx.aixufei.com**
+**爱续费：https://cwxaichong.com/**
 
 > 爱续费为第三方服务平台，并非 OpenAI 官方网站。具体套餐、价格、处理时间和相关规则，请以网站实时页面为准。
